@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Resume — Jane Doe</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script defer src="js/scripts.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo"><a href="index.html">My Portfolio</a></h1>
+      <nav>
+        <ul class="nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a class="active" href="resume.html">Resume</a></li>
+          <li><a href="biodata.html">Bio-data</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="resume-card">
+      <header class="resume-header">
+        <img src="assets/profile.svg" alt="Profile" class="avatar small">
+        <div>
+          <h2>Mohammed Sameer LA</h2>
+          <p class="muted">Software Developer — mohammedsameer23450@gmail.com — +91 6363319459</p>
+        </div>
+        <div class="actions">
+          <button id="print-resume" class="btn">Print</button>
+          <a class="btn ghost" href="biodata.html">View Bio-data</a>
+        </div>
+      </header>
+
+      <section>
+        <h3>Professional Summary</h3>
+        <p>Passionate Software Developer with experience in building scalable web and mobile applications using modern technologies. Skilled in problem-solving, collaborating within agile teams, and continuously learning new programming languages and frameworks.</p>
+      </section>
+
+      <section>
+        <h3>Projects</h3>
+        <div class="job">
+          <h4>Library Management System</h4>
+          <p class="muted">June 2025</p>
+          <ul>
+            <li>Developed a Library Management System using Python and SQLite to manage books, members, and transactions efficiently.</li>
+            <li>Implemented features for adding, updating, issuing, and returning books with proper database handling.</li>
+            <li>Designed a simple CLI interface for librarians to perform day-to-day operations seamlessly.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <h4>PDF Merger</h4>
+          <p class="muted">June 2024</p>
+          <ul>
+            <li>Developed a Python tool that merges multiple PDF files in the order provided by the user.</li>
+            <li>Implemented command-line input to specify the number and order of PDFs, ensuring accurate merging.</li>
+            <li>Leveraged the PyPDF2 library to handle PDF reading and writing efficiently.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="two-col">
+        <div>
+          <h3>Education</h3>
+          <p><strong>B.E. in Computer Science and Engineering</strong><br> Bangalore Institute of Technology — 2025 — Present<br><span class="muted">CGPA: 7.63</span></p>
+        </div>
+        <div>
+          <h3>Technical Skills</h3>
+          <ul class="skills">
+            <li>Java</li>
+            <li>Python</li>
+            <li>HTML/CSS</li>
+            <li>MySQL</li>
+            <li>MongoDB</li>
+            <li>Git</li>
+            <li>Postman</li>
+          </ul>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container"><small>&copy; 2025 Jane Doe</small></div>
+  </footer>
+</body>
+</html>

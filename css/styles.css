@@ -1,0 +1,46 @@
+:root{
+  --bg:#f6f8fb; --card:#fff; --accent:#0b7cff; --muted:#666; --text:#222; --radius:10px;
+}
+*{box-sizing:border-box}
+body{font-family:Inter,Segoe UI,Arial,Helvetica,sans-serif; margin:0; color:var(--text); background:var(--bg); line-height:1.5}
+.container{max-width:1000px;margin:0 auto;padding:20px}
+.site-header{background:#fff;border-bottom:1px solid #e6e9ef}
+.site-header .container{display:flex;align-items:center;justify-content:space-between}
+.logo{margin:0;font-size:1.1rem}
+.nav{list-style:none;padding:0;margin:0;display:flex;gap:12px}
+.nav a{display:inline-block;padding:14px 8px;color:var(--muted);text-decoration:none;border-radius:6px}
+.nav a:hover,.nav a.active{background:rgba(11,124,255,.08);color:var(--accent)}
+.hero{display:grid;grid-template-columns:1fr 300px;gap:20px;align-items:start;padding:40px 20px}
+.intro h2{margin-top:0}
+.profile-card{background:var(--card);padding:20px;border-radius:var(--radius);box-shadow:0 6px 20px rgba(10,20,40,.06);text-align:center}
+.avatar{width:120px;height:120px;border-radius:50%;background:#eee;display:block;margin:0 auto 12px}
+.avatar.small{width:72px;height:72px}
+.muted{color:var(--muted)}
+.compact-list{list-style:none;padding:0;margin:0;font-size:0.95rem}
+.compact-list li{margin:6px 0}
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:10px 14px;border-radius:8px;text-decoration:none;border:none;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--accent);border:1px solid rgba(11,124,255,.12)}
+.site-footer{padding:18px 0;text-align:center;color:var(--muted)}
+.resume-card,.biodata-card{background:var(--card);padding:22px;border-radius:12px;box-shadow:0 6px 30px rgba(10,20,40,.05);margin:24px 0}
+.resume-header{display:flex;align-items:center;gap:16px}
+.resume-header .actions{margin-left:auto}
+.two-col{display:grid;grid-template-columns:1fr 280px;gap:20px}
+.job{margin-bottom:12px}
+.skills{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.skills li{background:#eef6ff;padding:6px 8px;border-radius:6px;color:var(--accent)}
+.biodata-table{width:100%;border-collapse:collapse}
+.biodata-table th{text-align:left;padding:8px;background:#fafafa;border-top:1px solid #f0f0f0;width:180px}
+.biodata-table td{padding:8px;border-top:1px solid #f0f0f0}
+
+@media(max-width:880px){
+  .hero{grid-template-columns:1fr}
+  .two-col{grid-template-columns:1fr}
+  .nav{gap:6px}
+}
+
+@media print{
+  body{background:#fff}
+  .site-header,.site-footer,.btn{display:none}
+  .container{max-width:700px}
+  .resume-card,.biodata-card{box-shadow:none;border-radius:0}
+}
